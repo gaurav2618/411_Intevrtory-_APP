@@ -74,4 +74,4 @@ Both team members contributed to reviewing and integrating the final application
 ## Project Progress Report
 
 - [Word report](PROJECT_REPORT.docx)
-- [Markdown report](PROJECT_REPORT.md)
+
